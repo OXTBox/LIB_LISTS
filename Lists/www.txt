@@ -1,4 +1,0 @@
-{
- "$file": "blobs/MasterLists__stack__Lists__www.txt",
- "chars": 120632
-}

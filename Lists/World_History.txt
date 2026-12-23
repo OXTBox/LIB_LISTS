@@ -1,4 +1,0 @@
-{
- "$file": "blobs/MasterLists__stack__Lists__World_History.txt",
- "chars": 48942
-}
