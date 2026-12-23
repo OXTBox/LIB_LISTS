@@ -2,6 +2,7 @@
 
 Source: XTJSON/batch/MasterLists_02_09_2026_DND_DATAS_Not_List_removed/stack_MasterLists.json (stack custom property sets).
 Split 17 Nov 2026 by name only: one file per custom property, `<set>/<property>.txt`. Contents were never read.
+23 Dec 2026: eight lists that had only been pointers since the split were copied in (Artist, Businesses, Occupations_2025, One_Liners, Phobias, World_History, extensions_file_types, randomNPCFromForum).
 Use: names, places, random or categorized things for games (e.g. Genetic Anomaly Detector streets, businesses, people; star names).
 Added by the owner 17 Nov: `Lists/Galactica_Star_Names.txt`, star names from Galactica 4's sample save (for GAD's star map).
 Lines/bytes are counts only. Files marked (json) held nested arrays and are saved as JSON text.
@@ -24,6 +25,7 @@ Lines/bytes are counts only. Files marked (json) held nested arrays and are save
 | file | lines | bytes |
 |---|---|---|
 | data/NPC_Data_Categories.txt | 88 | 2629 |
+| data/randomNPCFromForum.txt | 63 | 29254 |
 | data/Widow.txt | 1 | 229 |
 
 ## Garments
@@ -122,6 +124,7 @@ Lines/bytes are counts only. Files marked (json) held nested arrays and are save
 | Lists/Art_Subject.txt | 376 | 3083 |
 | Lists/Art_Surface.txt | 229 | 2108 |
 | Lists/Art_Type.txt | 137 | 1394 |
+| Lists/Artist.txt | 3303 | 47620 |
 | Lists/ASCII_Binary_Font.txt | 256 | 16895 |
 | Lists/body_fit.txt | 53 | 413 |
 | Lists/body_heavy.txt | 65 | 576 |
@@ -132,6 +135,7 @@ Lines/bytes are counts only. Files marked (json) held nested arrays and are save
 | Lists/body_type.txt | 43 | 361 |
 | Lists/bra.txt | 70 | 994 |
 | Lists/breast_size.txt | 6 | 83 |
+| Lists/Businesses.txt | 1820 | 44901 |
 | Lists/Camera_Location.txt | 10 | 124 |
 | Lists/Career_Names.txt | 617 | 8002 |
 | Lists/Celtic_Cross.txt | 10 | 134 |
@@ -157,6 +161,7 @@ Lines/bytes are counts only. Files marked (json) held nested arrays and are save
 | Lists/Ethnicity.txt | 45 | 351 |
 | Lists/example_location_descriptions.txt | 7 | 253 |
 | Lists/Excuses.txt | 100 | 4143 |
+| Lists/extensions_file_types.txt | 331 | 28851 |
 | Lists/Fantasy_Class.txt | 282 | 3449 |
 | Lists/Fantasy_Monsters.txt | 385 | 4028 |
 | Lists/fashion_models_1980s.txt | 20 | 310 |
@@ -200,7 +205,9 @@ Lines/bytes are counts only. Files marked (json) held nested arrays and are save
 | Lists/Mythic_Monsters.txt | 1276 | 11667 |
 | Lists/neckwear.txt | 38 | 429 |
 | Lists/NPC_Encounter.txt | 254 | 2497 |
+| Lists/Occupations_2025.txt | 965 | 23487 |
 | Lists/Occupations_COC_1920s.txt | 241 | 2290 |
+| Lists/One_Liners.txt | 663 | 47168 |
 | Lists/outfit_cottagecore.txt | 21 | 1562 |
 | Lists/outfit_goth.txt | 15 | 885 |
 | Lists/outfit_preppy.txt | 16 | 785 |
@@ -209,6 +216,7 @@ Lines/bytes are counts only. Files marked (json) held nested arrays and are save
 | Lists/pants_1980s.txt | 70 | 1990 |
 | Lists/pants_simple_1980s.txt | 25 | 344 |
 | Lists/Personality_Adjectives.txt | 279 | 2379 |
+| Lists/Phobias.txt | 1159 | 21841 |
 | Lists/photographers_1980s.txt | 40 | 552 |
 | Lists/Poses.txt | 30 | 427 |
 | Lists/Posture.txt | 22 | 203 |
@@ -239,6 +247,7 @@ Lines/bytes are counts only. Files marked (json) held nested arrays and are save
 | Lists/types_1980s.txt | 99 | 1643 |
 | Lists/types_men_1980s.txt | 90 | 914 |
 | Lists/Weather.txt | 203 | 5535 |
+| Lists/World_History.txt | 1222 | 49023 |
 
 ## LLM_system_prompts
 
@@ -336,8 +345,3 @@ Lines/bytes are counts only. Files marked (json) held nested arrays and are save
 | file | lines | bytes |
 |---|---|---|
 | user_selections/current_category.txt | 1 | 13 |
-
-## World
-
-| file | lines | bytes |
-|---|---|---|
